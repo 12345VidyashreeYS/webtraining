@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    # Function Declaration
+    <script>
+        function greet()
+        {
+            console.log("A Very Good Morning!!")
+        }
+        greet()
+    </script>
+
+    # Function Expression
+
+    <script>
+        const greet1 = function()
+        {
+            console.log("A Very Good Morning!!!!!")
+        }
+        greet1()
+    </script>
+
+    # Parameters
+
+    <script>
+        function greet(name)
+        {
+            console.log(name)
+        }
+        greet("Hello")
+    </script>
+
+    # Default Parameter
+
+    <script>
+        function greet(name="Helloooo")
+        {
+            console.log(name)
+        }
+        greet()
+    </script>
+
+    # Optional Parameter
+
+    <script>
+        function Demo(name, age, marks)
+        {
+            console.log(name, age, marks)
+        }
+        Demo("Rama")
+    </script>
+
+    # Rest Parameter
+
+    <script>
+        function number(...n)
+        {
+            console.log(n)
+        }
+        number(1, 2, 3, 4, 5)
+    </script>
+
+    # De-Structured Parameter
+
+    <script>
+        function destructedParameter(name, age)
+        {
+            console.log(name, age)
+        }
+        destructedParameter({name: 'Vidyashree Y S', age:22})
+    </script>
+
+    <script>
+        function destructedParameter(name, age)
+        {
+            console.log(name, age)
+        }
+        destructedParameter({age:22, name: 'Vidyashree Y S'})
+    </script>
+
+    # Arguments
+
+    <script>
+        function add(a, b)
+        {
+            let c= a+b
+            console.log(c)
+        }
+        add(10, 20)
+    </script>
+
+    <script>
+        function add(a, b)
+        {
+            let c= a+b
+            console.log(c)
+        }
+        let x=10
+        let y=20
+        add(x, y)
+    </script>
+
+    # return Statement
+
+    <script>
+        function add(a, b)
+        {
+            return a+b
+        }
+        let z=10
+        let k=20
+        let r=add(z, k)
+        console.log(r)
+    </script>
+</body>
+</html>

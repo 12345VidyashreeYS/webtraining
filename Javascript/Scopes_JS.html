@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+<!-- Global Scope -->
+
+    <!-- <script>
+
+        let city= "Banglore"
+        function demo(){
+            console.log(city)
+        }
+        console.log(city)
+        demo()
+        console.log(city)
+
+    </script> -->
+
+<!-- # local Scope
+
+    <script>
+
+        function ldemo()
+        {
+            let city= "Raya"
+            console.log(city)
+            {
+                console.log(city)
+            }
+        }
+        // console.log(city) # Error
+        ldemo()
+    </script> -->
+
+<!-- # block Scope
+
+    <script>
+
+        function bdemo()
+        {
+            let city= "Raya"
+            console.log(city)
+            {
+                let a =10
+                console.log(a)
+                console.log(city)
+            }
+            console.log(city)
+        }
+        bdemo()
+
+    </script> -->
+
+# lexical Scope
+
+    <script>
+
+        function outer()
+        {
+            var a = 10  
+            console.log(a)
+
+            return function inner()
+            {
+                var b = 20
+                console.log(b)
+                console.log(a)
+            }
+            // console.log(a)
+            // console.log(b)
+        }
+
+        let r= outer()
+        r()
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function greet()
+        {
+            console.log("A Very Good Morning!!")
+        }
+        greet()
+    </script>
+
+    # Callback function
+
+    <script>
+        function greet()
+        {
+            console.log("Hello")
+        }
+        function display(Callback)
+        {
+            Callback()
+        }
+        display(greet)
+    </script>
+
+    <script>
+        function payment(successCallBack)
+        {
+            console.log("Payement is done")
+            successCallBack()
+        }
+        function order()
+        {
+            console.log("Order Successfull")
+        }
+        payment(order)
+    </script>
+
+    # Callback function passing Parameter
+
+    <script>
+        function add(a, b)
+        {
+            console.log(a+b)
+        }
+        function Claculator(Callback)
+        {
+            Callback(10, 20)
+        }
+        Claculator(add)
+    </script>
+
+    # Higher Order function
+
+    <script>
+        function add(a, b)
+        {
+            console.log(a+b)
+        }
+        function Claculator(a)
+        {
+            a(10, 20)
+        }
+        Claculator(add)
+    </script>
+
+    # Arrow function
+
+    <script>
+        const greet1=() => console.log("Hello")
+        greet1()
+    </script>
+
+    <script>
+        const greet2=(a, b) => console.log(a+b)
+        greet2(5, 10)
+    </script>
+
+    # IIFE(Imeadiately Invoked function expression)
+
+    <script>
+        (function(){
+            console.log("runs immediately")
+        })
+        ()
+    </script>
+
+    <script>
+        (function(a, b){
+            console.log(a+b, "runs immediately")
+        })
+        (5, 5)
+    </script>
+</body>
+</html>

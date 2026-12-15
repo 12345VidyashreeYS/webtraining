@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <script>
+        const array1= [203, 2, 3, 4, 5]
+        let r= array1.reduce((acc, curr) => acc+curr, 0)
+        console.log(r)
+    </script>
+
+    <script>
+        const array2= [1, 2, 3, 4, 5]
+        let res= array2.reduce((acc, curr) => acc*curr)
+        console.log(res)
+    </script>
+
+    # map
+
+    <script>
+        const array3= [1, 2, 3, 4, 5]
+        console.log(array3.map(n => n*n))
+    </script>
+
+    # filter
+
+    <script>
+        const array4= [1, 2, 3, 4, 5]
+        console.log(array4.filter(n => n%2==0))
+    </script>
+
+</body>
+</html>

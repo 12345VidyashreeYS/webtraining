@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        for (let i=0; i<=10; i++)
+    {
+        console.log(i)
+    }
+    </script>
+
+    <script>
+        let d = {name:'rama', age:22}
+        console.log(d)
+        console.log(d.name)
+
+        for (let i in d){
+            console.log(i, d[i])
+        }
+    </script>
+
+    <script>
+        let l = ['Python', 'Java', 'C++']
+        for (let i of l)
+    {
+        console.log(i)
+    }
+    </script>
+
+    <script>
+        let i=0;
+        while (i<=10)
+        {
+            console.log(i)
+            i+=1
+        }
+    </script>
+
+    <script>
+        let j = 10;
+        do{
+            console.log(j)
+            j+=1
+        } while(j<10)
+    </script>
+
+    <script>
+        for(let i=0; i<10; i++)
+        {
+            if (i==3)
+            {
+                break
+            }
+        console.log(i)
+        }
+    </script>
+
+    <script>
+        for(let i=0; i<10; i++)
+        {
+            if (i==3)
+            {
+                continue
+            }
+        console.log(i)
+        }
+    </script>
+
+    <script>
+        let a = Number(prompt())
+        switch(a){
+            case 1: if(a==1)
+            {
+                console.log("1 Code is executed")
+                break
+            }
+            case 2: if(a==2)
+            {
+                console.log("2 Code is executed")
+                break
+            }
+            default:
+            {
+                console.log("No condition es executed")
+            }
+        }
+    </script>
+</body>
+</html>

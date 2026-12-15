@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let person = {name : 'Ramu', 
+                    age : 54, 
+                    place : 'Banglore',
+            greet : function(){
+                console.log("Hello")
+                console.log(person.name)
+            }
+        }
+        person.greet()
+        console.log(person.age)
+        console.log(person)
+        person.height = 5.8
+        console.log(person.height)
+        console.log(person)
+        console.log(person['age'])
+        person.name = "Sitha"
+        console.log(person.name)
+        console.log(person)
+        delete person.height
+        console.log(person)
+    </script>
+
+# Nested Dictionary
+
+    <script>
+        let me = [
+            {name:'rama', age: 25},
+            {name:'sita', age: 23},
+            {name:'ravana', age: 45}
+        ]
+        console.log(me)
+    </script>
+</body>
+</html>

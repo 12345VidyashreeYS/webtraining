@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function add1(a)
+        {
+            return function add2(b)
+            {
+                return function add3(c)
+                {
+                    return a+b+c
+                }
+            }
+        }
+        r1=add1(5)(10)(15)
+        console.log(r1)
+    </script>
+
+    <script>
+        function add1(a, b)
+        {
+            return function add2(b)
+            {
+                return function add3(c)
+                {
+                    return a+b+b+c
+                }
+            }
+        }
+        r1=add1(5, 5)(10)(15)
+        console.log(r1)
+    </script>
+
+    <script>
+        function add1(a, b)
+        {
+            return function add2(c)
+            {
+                return function add3(d)
+                {
+                    return a+b+c+d
+                }
+            }
+        }
+        r1=add1(5, 5)(10)(15)
+        console.log(r1)
+    </script>
+
+    <script>
+        const add4 = a => b => a+b
+        console.log(add4(5)(5))
+    </script>
+
+    <script>
+        const add5 = (a,b) => (c,d)=> a+b+c+d
+        console.log(add5(5, 10)(5, 20))
+    </script>
+
+# Javascripts Closure
+
+    <script>
+        function outer()
+        {
+            console.log("Entering Outer")
+                function Inner()
+                {
+                    console.log("Entering Inner")
+                    console.log("Processing")
+                    console.log("Leaving Inner")
+                }
+                return Inner
+            }
+            let ref = outer()
+            ref()
+    </script>
+</body>
+</html>
